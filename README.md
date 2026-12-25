@@ -1,16 +1,47 @@
-## Hi there 👋
+# APEXER — Cross-Border E-Commerce AI Visual & Product Video Workbench
 
-<!--
-**ApexerAI/ApexerAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**APEXER** ([English Overview](https://apexerai.com/en?source=github_profile) | [About & Official Entity](https://apexerai.com/en/about?source=github_profile) | [E-Commerce Solutions Hub](https://apexerai.com/en/solutions?source=github_profile) | [Real Case Study (`8BitDo`, 2026-11-03)](https://apexerai.com/en/cases?source=github_profile) | [English Features Hub](https://apexerai.com/en/features?source=github_profile) | [Pay-as-You-Go Multi-Platform Solution](https://apexerai.com/en/solutions/multi-platform-ecommerce?source=github_profile) | [Apparel & Footwear Try-On Solution](https://apexerai.com/en/solutions/apparel-virtual-try-on?source=github_profile) | [TikTok Shop & Short-Video Solution](https://apexerai.com/en/solutions/tiktok-shop-sellers?source=github_profile) | [Amazon Bulk Sellers Solution](https://apexerai.com/en/solutions/amazon-bulk-sellers?source=github_profile) | [Pricing & Live Estimator (CNY)](https://apexerai.com/en/pricing?source=github_profile) | [Seller Guides Hub](https://apexerai.com/en/blog?source=github_profile) | [FAQ (12 Q&As)](https://apexerai.com/en/faq?source=github_profile) | [Visual & AI Glossary (16 Terms)](https://apexerai.com/en/glossary?source=github_profile)) is an **AI product image, product video, and desktop AI Canvas workbench built specifically for cross-border e-commerce sellers — NOT a CRM, sales lead-generation tool, or customer-support bot**. Official entity details (`杭州艾普智象科技有限公司`) and all 6 verified official `sameAs` channels are published on [APEXER About](https://apexerai.com/en/about?source=github_profile).
 
-Here are some ideas to get you started:
+## All 17 Core Workbench Landing Pages (Full Native English — [Browse All on Features Hub](https://apexerai.com/en/features?source=github_profile))
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[AI White Background Generator](https://apexerai.com/en/features/white-background?source=github_profile)** — Pure white `RGB(255,255,255)` Amazon & marketplace main images with pay-as-you-go pricing from `CNY 9.90`.
+- **[Product Main Images](https://apexerai.com/en/features/product-main-images?source=github_profile)** — Clean main image sets structured for cross-marketplace listing ratios and storefront grids.
+- **[Amazon Product Images](https://apexerai.com/en/features/amazon-product-images?source=github_profile)** — Listing-ready main and secondary product images aligned with marketplace compliance checks.
+- **[Scene Replacement](https://apexerai.com/en/features/scene-replacement?source=github_profile)** — Swap backgrounds into lifestyle settings while checking contact shadows, main light direction, and edge color spill.
+- **[Product Replacement](https://apexerai.com/en/features/product-replacement?source=github_profile)** — Keep an existing scene backdrop and replace the original item with your target product photo while verifying scale, contact shadows, and lighting.
+- **[AI Product Retouch](https://apexerai.com/en/features/ai-product-retouch?source=github_profile)** — Clean smudges, dust, and stray reflections on high-gloss products (starts from sharp source photos; does not invent illegible fine text).
+- **[Same-Style Visual Reference](https://apexerai.com/en/features/same-style?source=github_profile)** — Borrow composition and lighting atmosphere from **authorized references only** (never copy third-party trademarks or copyrighted elements; platform-case mode submits directly once pricing passes).
+- **[Selected-Area Image Editing](https://apexerai.com/en/features/image-editing?source=github_profile)** — Brush-masked local edits for isolated defects without regenerating an entire image (priced per submitted revision).
+- **[Basic Image Editor](https://apexerai.com/en/features/basic-image-editor?source=github_profile)** — Quick framing, crop, rotation, and basic visual adjustments before listing delivery.
+- **[Product Detail & Amazon A+ Pages](https://apexerai.com/en/features/product-detail-page?source=github_profile)** — Structured detail-page image sets and Amazon A+ module layouts grounded in one verified spec sheet.
+- **[AI Virtual Try-On](https://apexerai.com/en/features/virtual-try-on?source=github_profile)** — Apparel try-on visuals using authorized person and garment photos (optional style reference).
+- **[Batch Image Processing](https://apexerai.com/en/features/batch-image-processing?source=github_profile)** — Multi-SKU resizing comparing fit-with-padding vs. center-crop without blind low-res upscaling.
+- **[AI Marketing Design](https://apexerai.com/en/features/marketing-design?source=github_profile)** — E-commerce promotional posters and social campaign visuals (live template catalog shown in UI).
+- **[Product Video Hub](https://apexerai.com/en/features/product-video?source=github_profile)** — Unified entry for product video workflows (available modes depend on selected model and current UI).
+- **[AI Product Video](https://apexerai.com/en/features/ai-video?source=github_profile)** — Single-image detail zoom and product showcase clips with stop-frame label verification.
+- **[Start & End Keyframe Video](https://apexerai.com/en/features/keyframe-video?source=github_profile)** — Two-frame transition videos controlled by opening and closing product photos (available entry modes depend on model and current UI).
+- **[Desktop AI Canvas](https://apexerai.com/en/features/ai-canvas?source=github_profile)** — Node-based multi-shot storyboarding for multi-color SKUs (desktop browser required; canvas layouts do not auto-stitch clips into one finished video).
+
+## Six Free Zero-Login Browser-Local Utilities (Files Never Leave Your Device)
+
+Run quick pre-upload checks and local batch exports in your browser with **zero login and zero file uploads** via the **[APEXER Free Browser Tools Hub](https://apexerai.com/en/free-tools?source=github_profile)**:
+
+- **[Free Batch E-Commerce Image Resizer & White Padding (1–10 Local Images + ZIP Export)](https://apexerai.com/en/tools/ecommerce-image-batch-resizer?source=github_profile)** — Batch resize 1–10 images locally with Amazon `2000×2000` pure white `RGB(255,255,255)` padding and one-click ZIP export, zero uploads. *Honest boundaries: adds white padding without background removal/cutout; Canvas exports strip XMP metadata—re-embed and verify `XMP dc:subject` whenever AI-performer disclosure applies.*
+- **[E-commerce Image Size & Safe Crop Previewer](https://apexerai.com/en/tools/ecommerce-image-size-crop-preview?source=github_profile)** — Side-by-side **fit-with-padding vs. center-crop** preview across 7 marketplaces / 11 presets (Amazon, TikTok Shop, Temu, Shopee, Ozon, Taobao, Doudian).
+- **[Amazon Main Image Checker (1–10 Image Local Batch)](https://apexerai.com/en/tools/amazon-main-image-checker?source=github_profile)** — Browser-local 1–10 image batch preflight with zero uploads: `RGB(255,255,255)` border sampling, framing estimate, and keyword-only scan for the AI-performer marker.
+- **[Image XMP, Color Profile & EXIF Inspector](https://apexerai.com/en/tools/image-xmp-color-inspector?source=github_profile)** — Browser-local read-only inspection of structured `XMP dc:subject`, ICC color profiles (`sRGB` / `Display P3` / `Adobe RGB` / `CMYK`), and `EXIF Orientation`.
+- **[Transparent PNG Edge Checker & sRGB JPG Compressor](https://apexerai.com/en/tools/transparent-png-edge-and-srgb-compressor?source=github_profile)** — Inspect transparent PNG cutouts on dual black/white backdrops for white fringes or fake transparency, plus local 1–5MB sRGB JPG test compression & export (*exported JPGs do not retain XMP metadata*).
+- **[Product Video Safe-Zone Preview](https://apexerai.com/en/tools/product-video-safe-zone-preview?source=github_profile)** — Local MP4 center-crop ratios (`16:9`, `1:1`, `3:4`, `9:16`) and illustrative mobile UI margin guides (Taobao product detail pages do not display `9:16`).
+
+## Pay-As-You-Go Pricing in CNY, Estimated Image Yields & First Top-Up Doubling
+
+- **Starting from `CNY 9.90` (`¥9.90`) with non-expiring credits:** 8 live bundles (5 personal `CNY 9.90`–`CNY 499.00` + 3 team `CNY 999`–`CNY 4,999`); exact CNY pricing only with no monthly subscription lock-in; both purchased and bonus credits never expire.
+- **Dynamic image yield estimates & first personal recharge doubling:** Based on current public per-image credit ranges (`25–45` credits/image on homepage & creative tools; `25–150` on product-image design): **`CNY 9.90` yields ~22–39 images regular (`990` credits) / ~44–79 images on eligible first personal recharge (`1,980` credits, as low as ~`CNY 0.13`/image at the upper estimate)**; team bundle `CNY 4,999` yields ~15,552–27,994 images (`699,860` credits, ~`CNY 0.18`/image at upper estimate).
+- **Transparent quotes & zero charge on failure:** Live pre-run quotes apply; failed runs are not charged; partial successes charge only for succeeded items (submitted tasks cannot be canceled). **Video tasks quote live by selected model, duration, and aspect ratio without fixed clip counts.**
+- Try the built-in zero-login **Budget & Image Yield Real-Time Estimator** on **[APEXER English Pricing](https://apexerai.com/en/pricing?source=github_profile)**.
+
+## Transparent Platform Boundaries
+
+- **Languages:** Main workbench supports **12 interface languages** and **20 product-image text languages or no text**.
+- **Registration:** Full workbench registration currently requires a **Mainland China mobile number capable of receiving SMS verification codes**; all 6 browser tools, all 17 English feature pages, Solutions Hub, Real Case Study (`8BitDo`), Pricing Estimator, FAQ, Glossary, and English Seller Guides require **zero login**.
+- **Workflow notes:** Desktop AI Canvas requires a desktop browser and does not auto-stitch clips into a single finished video.
