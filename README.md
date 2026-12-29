@@ -77,3 +77,13 @@ See live bundles, rules, and try the built-in zero-login **Budget & Image Yield 
 - **Languages:** Main workbench supports **15 interface languages** (switching UI language does not change generated image-text or video output language) and **20 product-image text languages or no text**.
 - **Registration:** Full workbench registration currently requires a **Mainland China mobile number capable of receiving SMS verification codes**; all seven browser tools, `/en/about`, `/en/cases` (including `/en/cases/product-main-images` & `/en/cases/detail-page-images`), `/en/solutions`, `/en/blog`, all 7 English solution pages (`/en/solutions/shopify-dtc-sellers`, `/en/solutions/china-ecommerce-sellers`, `/en/solutions/temu-shopee-sellers`, `/en/solutions/multi-platform-ecommerce`, `/en/solutions/apparel-virtual-try-on`, `/en/solutions/tiktok-shop-sellers`, `/en/solutions/amazon-bulk-sellers`), `/en/faq`, `/en/glossary`, `/en/pricing` (including the zero-login estimator), `/en/features`, all 17 native English feature pages above, and all 28 English guides require **zero login**.
 - **Workflow notes:** Desktop AI Canvas requires a desktop browser and does not auto-stitch clips into a single finished video; start-and-end frame video options depend on the selected model and current UI; Same-Style borrows composition and atmosphere from authorized references only (never copy third-party trademarks or copyrighted elements); all 17 core feature landing pages are live in English, while select standalone help docs such as `/help/ai-canvas-skill` are currently in Chinese.
+## Independent Software & AI Directory Listings
+
+- **[G2 (AI Image Generators Software — AI Enabled)](https://www.g2.com/products/apexer/reviews)** — Verified vendor profile under *Generative AI Software > AI Image Generators Software*
+- **[Capterra](https://www.capterra.com/p/10327126/APEXER/)** — Published software directory profile
+- **[GetApp](https://www.getapp.com/all-software/a/apexer/)** — Published software directory profile
+- **[Software Advice](https://www.softwareadvice.com/product/834668-APEXER/)** — Published software directory profile
+- **[Trustpilot (Claimed Profile)](https://www.trustpilot.com/review/apexerai.com)** — Domain-verified independent review profile
+- **[DEV.to (@apexerai)](https://dev.to/apexerai)** — Client-side e-commerce engineering guides
+- **[ClawHub (@apexerai)](https://clawhub.ai/apexerai)** — Official open-source skill publisher profile
+- **[AIGC.cn Directory Listing (CN)](https://www.aigc.cn/sites/124278.html)** — Listed Chinese AI tool directory profile
